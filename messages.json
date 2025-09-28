@@ -1,0 +1,259 @@
+{
+  "messages": [
+    {
+      "id": 1758891254749,
+      "text": "Bugun boshlash uchun eng yaxshi kun!",
+      "type": "short"
+    },
+    {
+      "id": 1758891254750,
+      "text": "Harakat qilmasangiz, hech narsa o'zgarmaydi.",
+      "type": "quote"
+    },
+    {
+      "id": 1758891254751,
+      "text": "Kichik qadamlar ham katta natijaga olib keladi.",
+      "type": "action"
+    },
+    {
+      "id": 1758891254752,
+      "text": "Hech qachon taslim bo'lmang — davom eting.",
+      "type": "affirmation"
+    },
+    {
+      "id": 1758891254753,
+      "text": "Siz bunga qodirsiz!",
+      "type": "short"
+    },
+    {
+      "id": 1758891254754,
+      "text": "Bugungi sabr ertangi muvaffaqiyatni olib keladi.",
+      "type": "quote"
+    },
+    {
+      "id": 1758891254755,
+      "text": "Muvaffaqiyat kichik qadamlardan boshlanadi.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254756,
+      "text": "Har kuni yangi imkoniyat — bugun birini tanlang.",
+      "type": "action"
+    },
+    {
+      "id": 1758891254757,
+      "text": "Qo'rqmang, urinib ko'ring.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254758,
+      "text": "Har bir muvaffaqiyatsizlik yangi saboqdir.",
+      "type": "reflection"
+    },
+    {
+      "id": 1758891254759,
+      "text": "O'zingizga ishonishni boshlang.",
+      "type": "affirmation"
+    },
+    {
+      "id": 1758891254760,
+      "text": "O'zgarish sizdan boshlanadi — bugun bir narsa o'zgartiring.",
+      "type": "action"
+    },
+    {
+      "id": 1758891254761,
+      "text": "Har kuni biroz yaxshiroq bo'ling.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254762,
+      "text": "Kechikganingiz — tashlamaganingiz demak.",
+      "type": "quote"
+    },
+    {
+      "id": 1758891254763,
+      "text": "Har qanday katta daraxt bir urug'dan boshlanadi.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254764,
+      "text": "Hayot kurashni yoqtiradi — siz ham!",
+      "type": "affirmation"
+    },
+    {
+      "id": 1758891254765,
+      "text": "Baxtli bo'lish — tanlovdir.",
+      "type": "reflection"
+    },
+    {
+      "id": 1758891254766,
+      "text": "O'z vaqtingizni qadrlang — har daqiqa muhim.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254767,
+      "text": "Sabr — kuchning kaliti.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254768,
+      "text": "Orzularingiz uchun ishlang, boshqalarnikini emas.",
+      "type": "quote"
+    },
+    {
+      "id": 1758891254769,
+      "text": "Hamma yo'lni o'zingiz uchun oching.",
+      "type": "action"
+    },
+    {
+      "id": 1758891254770,
+      "text": "Muvaffaqiyat — har kuni qayta harakat qilish.",
+      "type": "quote"
+    },
+    {
+      "id": 1758891254771,
+      "text": "Yaxshi kunlar keladi, sabr qiling.",
+      "type": "reflection"
+    },
+    {
+      "id": 1758891254772,
+      "text": "Hamma narsani bilish shart emas — urinish kifoya.",
+      "type": "action"
+    },
+    {
+      "id": 1758891254773,
+      "text": "Orqaga emas, oldinga qadam tashlang.",
+      "type": "action"
+    },
+    {
+      "id": 1758891254774,
+      "text": "Bir qaror hayotingizni o'zgartirishi mumkin.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254775,
+      "text": "Hech qachon o'z orzularingizni unutmay qo'ymang.",
+      "type": "affirmation"
+    },
+    {
+      "id": 1758891254776,
+      "text": "Har bir tong yangi imkoniyatdir — bugun foydalaning.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254777,
+      "text": "Yaxshi fikrlar yaxshi hayot olib keladi.",
+      "type": "reflection"
+    },
+    {
+      "id": 1758891254778,
+      "text": "Harakat qilgan inson hech qachon yutqazmaydi.",
+      "type": "quote"
+    },
+    {
+      "id": 1758891254779,
+      "text": "O'zingizga ishonish — yarim yo'lni bosib o'tishdir.",
+      "type": "affirmation"
+    },
+    {
+      "id": 1758891254780,
+      "text": "Xatolardan qo'rqmang — ular sizni o'stiradi.",
+      "type": "reflection"
+    },
+    {
+      "id": 1758891254781,
+      "text": "O'zingizni seving — bu ham muvaffaqiyatning bir qismi.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254782,
+      "text": "Bugun qilingan mehnat — ertangi omad.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254783,
+      "text": "O'zingizni yengsangiz, hamma narsani yengasiz.",
+      "type": "affirmation"
+    },
+    {
+      "id": 1758891254784,
+      "text": "Sabrli bo'ling, vaqt hamma narsani ko'rsatadi.",
+      "type": "reflection"
+    },
+    {
+      "id": 1758891254785,
+      "text": "O'zingizni taqqoslamang — o'zingizni yaxshilang.",
+      "type": "quote"
+    },
+    {
+      "id": 1758891254786,
+      "text": "Baxt sizning ichingizda — uni toping.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254787,
+      "text": "Hech qachon boshlash uchun kech emas.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254788,
+      "text": "Shunchaki davom eting — harakat sizga natija beradi.",
+      "type": "action"
+    },
+    {
+      "id": 1758891254789,
+      "text": "Siz — o'zingizning eng katta imkoniyatingizsiz.",
+      "type": "affirmation"
+    },
+    {
+      "id": 1758891254790,
+      "text": "Muvaffaqiyat sabr va qat'iyatda.",
+      "type": "quote"
+    },
+    {
+      "id": 1758891254791,
+      "text": "Kuch — har kuni qayta harakat qilishda.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254792,
+      "text": "Hayotingizni o'zgartiradigan inson — bu sizning o'zingiz.",
+      "type": "affirmation"
+    },
+    {
+      "id": 1758891254793,
+      "text": "Har kuni yangi imkoniyat bor — foydalaning.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254794,
+      "text": "Reja tuzing, keyin birinchi kichik qadamni qo'ying.",
+      "type": "action"
+    },
+    {
+      "id": 1758891254795,
+      "text": "Fikrlaringizni pozitivga burish — kundalik odat.",
+      "type": "reflection"
+    },
+    {
+      "id": 1758891254796,
+      "text": "Boshqalar qanday fikrda bo'lishidan qat'iy nazar, ishlang.",
+      "type": "quote"
+    },
+    {
+      "id": 1758891254797,
+      "text": "Orzularni yozing va har kuni bir kichik amaliy ish bajaring.",
+      "type": "action"
+    },
+    {
+      "id": 1758891254798,
+      "text": "Kichik g'alabalar ham nishonlanishi kerak.",
+      "type": "short"
+    },
+    {
+      "id": 1758891254799,
+      "text": "Bugun nimani boshlaysiz? — Birinchi qadamni qo'ying.",
+      "type": "call-to-action"
+    }
+  ]
+}
